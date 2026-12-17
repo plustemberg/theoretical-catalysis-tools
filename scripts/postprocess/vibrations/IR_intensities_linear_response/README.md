@@ -41,8 +41,8 @@ This directory includes:
 - `statistics.txt`  
   Summary of the number of atoms, vibrations, and matrix operations
 
-- `Dissertation.pdf`  
-  Additional theoretical background on DFPT vibrational properties, Born effective charges, and IR intensities
+- Theoretical background (not included in this repository): D. Karhánek, PhD thesis, University of Vienna,
+  chapter 2.10.3, available at http://othes.univie.ac.at/10117/
 
 ## Workflow
 
@@ -93,3 +93,15 @@ NSW      = 1
 NWRITE   = 3
 ISYM     = 0
 
+```
+
+## Licence and third-party material
+
+- `intensity.sh` is the script by David Karhánek
+  (https://github.com/dakarhanek/VASP-infrared-intensities, DOI 10.5281/zenodo.3930989),
+  distributed under the GNU General Public License v3.0. The full licence text is in
+  `LICENSE_intensity_sh_GPL-3.0.txt` in this folder.
+- The method follows Giannozzi and Baroni, J. Chem. Phys. 100, 8537 (1994),
+  https://doi.org/10.1063/1.466753.
+- `POTCAR` is **not** included: the VASP licence does not allow redistributing POTCAR files.
+  Use the PAW potentials of your own VASP licence (the `POTCAR` headers in `OUTCAR` show which ones were used).
